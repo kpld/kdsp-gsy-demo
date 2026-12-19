@@ -1,5 +1,7 @@
 # KDSP on GSYVideoPlayer
 
+English | [中文](README.zh-CN.md)
+
 A private streaming protocol (`kdsp://` — TCP + custom frame header +
 raw H.264) added to [GSYVideoPlayer](https://github.com/CarGuo/GSYVideoPlayer)
 by porting it into the FFmpeg inside GSY's ijkplayer fork.
